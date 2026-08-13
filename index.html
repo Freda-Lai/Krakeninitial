@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>Git 初學者指南</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 20px auto; padding: 20px; color: #333; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #eee; }
+        h2 { color: #e67e22; margin-top: 30px; }
+        code { background: #f4f4f4; padding: 2px 5px; border-radius: 4px; color: #c7254e; font-family: monospace; }
+        pre { background: #2d3436; color: #dfe6e9; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        .step { background: #f9f9f9; padding: 15px; border-left: 5px solid #3498db; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <h1>Git 初學者操作指南</h1>
+    <p>Git 是一個強大的版本控制系統，以下是最基礎的操作流程，幫助你開始管理你的專案。</p>
+
+    <h2>1. 初始化專案</h2>
+    <div class="step">
+        <p>在你的專案資料夾中，執行以下指令來建立 Git 倉庫：</p>
+        <pre>git init</pre>
+    </div>
+
+    <h2>2. 查看狀態</h2>
+    <div class="step">
+        <p>隨時使用此指令查看哪些檔案已被修改或新增：</p>
+        <pre>git status</pre>
+    </div>
+
+    <h2>3. 暫存檔案 (Staging)</h2>
+    <div class="step">
+        <p>將檔案加入暫存區，準備送交（Commit）：</p>
+        <pre># 加入特定檔案
+git add [檔案名稱]
+
+# 加入所有變動的檔案
+git add .</pre>
+    </div>
+
+    <h2>4. 提交紀錄 (Commit)</h2>
+    <div class="step">
+        <p>將暫存區的檔案正式儲存到版本紀錄中：</p>
+        <pre>git commit -m "這裡輸入你的提交說明"</pre>
+    </div>
+
+    <h2>5. 查看紀錄</h2>
+    <div class="step">
+        <p>查看過去所有的提交歷史：</p>
+        <pre>git log</pre>
+    </div>
+
+    <h2>6. 遠端連結 (GitHub/GitLab)</h2>
+    <div class="step">
+        <p>將本地專案推送到遠端倉庫：</p>
+        <pre># 設定遠端倉庫位址
+git remote add origin [遠端倉庫網址]
+
+# 推送分支到遠端
+git push -u origin main</pre>
+    </div>
+
+    <hr>
+    <p><em>提示：保持良好的習慣，經常 commit 並撰寫清楚的說明訊息！</em></p>
+
+</body>
+</html>
